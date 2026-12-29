@@ -1,0 +1,9 @@
+# Solo para desarrollo local con `wrangler dev` (NUNCA subir a git ni usar en producción).
+# Si CF_ACCESS_AUD está vacío y el host es localhost o 127.0.0.1, permite probar la app sin Access.
+DEV_AUTH_BYPASS_EMAIL="tu-correo@gmail.com"
+
+# En producción usa `wrangler secret put` (NO pongas secretos aquí en git):
+# CF_ACCESS_TEAM_DOMAIN="tu-equipo.cloudflareaccess.com"
+# CF_ACCESS_AUD="<AUD_TAG_DE_CLOUDFLARE_ACCESS>"
+# ALLOWED_EMAIL="tu-correo@gmail.com"
+# ORS_API_KEY="<OPCIONAL_OPENROUTESERVICE>"
